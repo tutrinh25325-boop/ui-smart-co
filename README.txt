@@ -1,45 +1,15 @@
-U&I SMART C/O – BẢN DEMO HỌC TẬP
-=================================
-Cách chạy trên Windows bằng Visual Studio Code
-1. Giải nén ZIP thành thư mục smart-co.
-2. Mở VS Code > File > Open Folder > chọn smart-co.
-3. Mở Extensions (Ctrl+Shift+X), tìm Live Server, cài extension của Ritwick Dey.
-4. Mở index.html, nhấp chuột phải > Open with Live Server (hoặc bấm Go Live).
-   Trình duyệt sẽ mở dashboard. Không cần Node.js, không cần API key hoặc hosting.
-   Nếu không cài Live Server, có thể mở index.html trực tiếp bằng trình duyệt;
-   tùy trình duyệt, khả năng lưu localStorage trên file:// có thể khác nhau.
+U&I SMART C/O – BẢN XỬ LÝ CHỨNG TỪ TỔNG QUÁT V4
+================================================
+Cài đặt / cập nhật GitHub Pages:
+1. Giải nén ZIP. Sao lưu dữ liệu hiện tại ở mục 13 (JSON xuất dữ liệu; chưa có nút nhập lại).
+2. Tải app.js, universal.js, index.html, style.css và README.txt trực tiếp vào thư mục gốc của repository hiện tại (không tải ZIP).
+3. Commit changes, kiểm tra Actions, mở lại link cũ, Ctrl+F5. Dòng BẢN XỬ LÝ CHỨNG TỪ TỔNG QUÁT V4 ở mục 05 xác nhận giao diện mới.
+Có thể mở thư mục bằng VS Code và Live Server.
 
-Mã nguồn
-- index.html: cấu trúc giao diện, menu, hộp thoại.
-- style.css: bố cục, màu sắc, giao diện responsive.
-- app.js: 13 chức năng, dữ liệu mô phỏng, tính toán và lưu localStorage.
+Sử dụng: tạo khách hàng, hồ sơ, chọn hồ sơ ở mục 05. Chọn nhiều tệp một lần bằng Ctrl/Shift. Web đọc tệp đầu, gợi ý loại chứng từ; kiểm tra loại, dữ liệu và các dòng hàng, xác nhận lưu. Tệp kế tiếp tự mở. Có nút thêm/xóa dòng và mở tệp kế tiếp (bỏ qua tệp chưa lưu nếu xác nhận). Mục 06 xem đối chiếu và so sánh tổng số lượng các bảng có cùng đơn vị. Không tự ghép các SKU với dòng C/O đã gộp.
 
-Thử nghiệm
-- Mục 02: tạo/sửa hồ sơ. Mục 03: quản lý khách hàng.
-- Mục 04: đánh dấu checklist; mục 01 và 11 tự cập nhật.
-- Mục 05: chọn hồ sơ, Nạp mẫu > Trích xuất theo mẫu > kiểm tra > lưu.
-  Chọn ảnh JPG/PNG dưới 1 MB rồi bấm OCR ảnh (tùy chọn) nếu có Internet.
-  OCR dùng Tesseract.js 5.1.1, tải thư viện từ CDN, nhận diện trong trình duyệt;
-  chỉ thử ảnh mô phỏng. Có thể không chạy nếu mạng/CDN bị chặn.
-  TXT/CSV dạng nhãn:giá trị và JSON có khóa phù hợp đọc trực tiếp.
-  PDF/DOCX/XLSX chỉ đính kèm, dán nội dung đã sao chép để trích xuất.
-- Mục 06: chọn hồ sơ DEMO-001 để xem khác biệt trọng lượng 500/510.
-- Mục 08: chọn DEMO-003, FOB=100 và VNM=45; RVC=55%.
-- Mục 10: ghi nhận thời điểm và nguồn. Mục 12: xác nhận bản nháp.
-- Mục 13: xuất CSV mở bằng Excel; In / lưu PDF bằng hộp thoại trình duyệt.
-  Sao lưu JSON chỉ xuất dữ liệu, chưa có chức năng nhập lại.
-  Khôi phục dữ liệu mẫu sẽ xóa dữ liệu đã nhập; cần xác nhận.
+Hỗ trợ: PDF có chữ (PDF.js), ảnh và PDF scan (Tesseract.js; bấm OCR PDF scan nếu cần), DOCX (Mammoth), XLS/XLSX (SheetJS), TXT/CSV/JSON. Cần Internet để tải các thư viện. DOCX/Excel đọc văn bản; CSV/tab có hàng tiêu đề phù hợp có thể nhận diện bảng. Bảng Invoice PDF dựa trên vị trí cột và kiểm tra số lượng x đơn giá, Form E dùng bố cục ô. Các loại chứng từ khác chủ yếu nhận diện nhãn, chưa đọc được mọi bảng PDF. Không có AI tạo sinh, không API key, không backend, không kết nối eCoSys. Không bảo đảm mọi bố cục đọc đầy đủ; không suy ra mã HS hoặc tiêu chí xuất xứ khi không có nguồn. Kiểm tra dữ liệu với chứng từ gốc trước khi lưu.
 
-GIỚI HẠN
-Mẫu gồm ba hồ sơ giả lập theo nhóm hàng gỗ, may mặc, hạt nhựa tái sinh.
-Không dùng số liệu giả lập như số liệu thực tế của U&I Logistics.
-Không kết nối eCoSys, không ký số, không thực hiện cấp C/O thật.
-Danh mục HS/PSR minh họa, không phải dữ liệu pháp luật đã xác minh.
-KPI chỉ tính trên mốc có dữ liệu; hạn nội bộ do người dùng đặt.
-Không có máy chủ, tài khoản đăng nhập hoặc phân quyền bảo mật thật.
-Dữ liệu cục bộ trên từng trình duyệt; có thể mất nếu xóa dữ liệu trang.
-Dung lượng localStorage giới hạn; mỗi tệp đính kèm tối đa 1 MB.
-Không tải chứng từ mật hay dữ liệu cá nhân thực vào bản demo.
-OCR qua CDN chưa kiểm tra được trong môi trường tạo bản demo.
+Giữ 13 chức năng, mã HS 8 số trên hồ sơ, 6 hoặc 8 số trên chứng từ. Danh mục nhóm hàng mở rộng. Giữ khóa LocalStorage smart-co-v1. Dữ liệu mỗi trình duyệt lưu riêng, chưa đồng bộ; tệp đính kèm tối đa 1 MB, tệp đọc tối đa 20 MB, PDF 50 trang, OCR PDF 10 trang/lần. Nếu bộ nhớ đầy thì sao lưu và giải phóng dung lượng trước khi lưu tiếp; không xóa dữ liệu nếu chưa sao lưu. Chỉ dùng dữ liệu giả lập hoặc đã ẩn thông tin mật. Không tải hồ sơ công ty lên repository công khai.
 
-Thư viện OCR tham khảo: https://github.com/naptha/tesseract.js
+KIỂM THỬ: node --check app.js và universal.js; chạy bộ nhận diện bằng tọa độ văn bản trích từ 3 PDF do người dùng cung cấp, nhận diện 1/25/5 dòng tương ứng; tổng Invoice 4.056 USD và 939,43 USD, Form E 25 chiếc. Kiểm thử bảng CSV giả lập 2 dòng. Chưa chạy thử tải thư viện CDN, OCR hoặc Office trực tiếp trên GitHub Pages; kiểm thử UI trình duyệt bị chặn bởi môi trường. Không đưa PDF thực tế hay dữ liệu trích từ chúng vào bộ mã nguồn.
